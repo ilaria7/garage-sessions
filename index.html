@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GARAGE SESSIONS — Bikers Night &amp; Community Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" aria-label="Garage Sessions Home">
+        <img src="assets/logo-garage-sessions.png" alt="Garage Sessions Events Logo" class="nav-logo" />
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#concept">Concept</a>
+        <a href="#eventi">Eventi</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#liste" class="btn-nav">Mettiti in Lista</a>
+      </nav>
+      <button class="burger" id="burgerBtn" aria-label="Apri menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <img src="assets/logo-garage-sessions.png" alt="Garage Sessions" class="hero-logo" />
+      <p class="hero-kicker">ROME BIKERS NIGHT · OPEN TO ALL</p>
+      <h1 class="hero-title">RIDE HARD.<br /><span>GATHER LOUDER.</span></h1>
+      <p class="hero-sub">
+        Non solo asfalto e motori: serate in club, pub, uscite e weekend pensati per ritrovarsi, fare community e vivere la notte insieme.
+      </p>
+      <div class="hero-cta">
+        <a href="#liste" class="btn btn-primary">Mettiti in Lista</a>
+        <a href="#eventi" class="btn btn-ghost">Prossimo Evento</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. CONCEPT -->
+  <section class="section" id="concept">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">01 / IL CONCEPT</span>
+        <h2>COS’È GARAGE SESSIONS</h2>
+        <p class="section-lead">
+          Garage Sessions nasce per riunire la community dei motociclisti fuori dai soliti giri: un format che unisce serate in discoteca e pub, ritrovi, uscite e weekend.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-num">01</span>
+          <h3>Club &amp; Nightlife</h3>
+          <p>Serate in locale, DJ set e piste pensate per staccare dal casco e fare gruppo senza rigidità.</p>
+        </article>
+        <article class="card">
+          <span class="card-num">02</span>
+          <h3>Pub, Uscite &amp; Weekend</h3>
+          <p>Dalle birre al pub ai giri in moto e ai fine settimana fuori porta: occasioni concrete per conoscersi dal vivo.</p>
+        </article>
+        <article class="card">
+          <span class="card-num">03</span>
+          <h3>Community Reale</h3>
+          <p>Uno spazio aperto a chi vive la moto come stile di vita, con serate accessibili e atmosfera diretta.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. EVENTI -->
+  <section class="section section-alt" id="eventi">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">02 / EVENTI</span>
+        <h2>LINE-UP &amp; CALENDARIO</h2>
+      </div>
+
+      <div class="event-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="next" role="tab" aria-selected="true">Next Events</button>
+        <button class="tab-btn" data-tab="past" role="tab" aria-selected="false">Passati</button>
+      </div>
+
+      <!-- NEXT EVENTS -->
+      <div class="tab-panel active" id="panel-next">
+        <article class="featured-event">
+          <div class="event-poster-wrap">
+            <img src="assets/flyer-xmas-edition.png" alt="Locandina Party in Garage Xmas Edition" />
+          </div>
+          <div class="event-details">
+            <span class="badge-live">PROSSIMO EVENTO · XMAS EDITION</span>
+            <h3>PARTY IN GARAGE — XMAS EDITION</h3>
+            <p class="event-meta">
+              <strong>Ven 18 Dic</strong> · <strong>23:00 – 03:30</strong> · Clara — Largo Teatro Valle, 4 · Roma Centro
+            </p>
+            <p class="event-desc">
+              DJ set all night long. <strong>15€ con 2 birre incluse</strong>. Info, liste e privè attivi.
+            </p>
+            <div class="event-actions">
+              <a href="#liste" class="btn btn-primary">Entra in Lista</a>
+              <a href="https://wa.me/393342017589?text=Ciao!%20Vorrei%20info%20e%20lista%20per%20Party%20in%20Garage%20Xmas%20Edition" target="_blank" rel="noopener" class="btn btn-ghost">Scrivi su WhatsApp</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- PAST EVENTS -->
+      <div class="tab-panel" id="panel-past">
+        <div class="past-box">
+          <p><strong>Stiamo per accendere il primo motore.</strong></p>
+          <p>
+            Non ci sono ancora eventi passati in archivio: il debutto ufficiale è <strong>Party in Garage — Xmas Edition</strong> (Ven 18 Dic). Da qui in avanti raccoglieremo serate, uscite e weekend.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. GALLERY -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">03 / GALLERY</span>
+        <h2>FOTO &amp; ARCHIVIO SERATE</h2>
+      </div>
+
+      <div class="coming-soon-box">
+        <div class="coming-badge">FIRST IGNITION SOON</div>
+        <h3>Le foto arrivano dopo il primo evento</h3>
+        <p>
+          Al momento non ci sono scatti caricati: stiamo per fare il primo evento. Dopo la serata pubblicheremo qui foto, clip e momenti della community.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. METTITI IN LISTA & INFO -->
+  <section class="section section-alt" id="liste">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">04 / LISTE &amp; INFO</span>
+        <h2>METTITI IN LISTA E CHIEDI INFORMAZIONI</h2>
+        <p class="section-lead">
+          Vuoi metterti in lista, chiedere dettagli su ingresso, privè o prossimi appuntamenti? Compila il form o contattaci direttamente.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <form class="list-form" id="listForm">
+          <div class="form-row">
+            <label for="nome">Nome / Nickname *</label>
+            <input type="text" id="nome" name="nome" placeholder="Es. Marco / MotoValerio" required />
+          </div>
+
+          <div class="form-row">
+            <label for="evento">Evento *</label>
+            <select id="evento" name="evento" required>
+              <option value="Party in Garage — Xmas Edition (Ven 18 Dic)">Party in Garage — Xmas Edition (Ven 18 Dic)</option>
+              <option value="Prossime Serate / Uscite / Weekend">Prossime Serate / Uscite / Weekend</option>
+              <option value="Generale / Community">Generale / Community</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="richiesta">Tipo di richiesta *</label>
+            <select id="richiesta" name="richiesta" required>
+              <option value="Mettiti in lista">Mettiti in lista</option>
+              <option value="Chiedi informazioni">Chiedi informazioni</option>
+              <option value="Richiesta privè">Richiesta privè</option>
+              <option value="Altro">Altro</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="persone">Numero persone</label>
+            <input type="number" id="persone" name="persone" min="1" max="30" value="1" />
+          </div>
+
+          <div class="form-row">
+            <label for="note">Note o domande</label>
+            <textarea id="note" name="note" rows="3" placeholder="Scrivi qui dettagli, orario o domande..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Invia Richiesta su WhatsApp</button>
+          <p class="form-hint" id="formStatus" role="status"></p>
+        </form>
+
+        <aside class="info-box">
+          <h3>Info, Liste &amp; Privè</h3>
+          <p>Contatto diretto per liste, privè, collaborazioni e informazioni sugli eventi:</p>
+          <div class="phone-card">
+            <span class="phone-label">TELEFONO / WHATSAPP</span>
+            <a href="tel:+393342017589" class="phone-number">+39 334 201 7589</a>
+          </div>
+          <div class="direct-btns">
+            <a href="https://wa.me/393342017589" target="_blank" rel="noopener" class="btn btn-primary">Apri WhatsApp</a>
+            <a href="tel:+393342017589" class="btn btn-ghost">Chiama Ora</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> GARAGE SESSIONS — Born to ride, made for gathering.</p>
+      <a href="tel:+393342017589">+39 334 201 7589</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
