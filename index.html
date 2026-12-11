@@ -3,25 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GARAGE SESSIONS — Bikers Night &amp; Community Events</title>
+  <title>GARAGE SESSIONS — Underground Bikers Night &amp; Community</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
+<body class="concrete-bg">
 
-  <!-- NAVBAR -->
+  <!-- LIVELLO PARALLASSE SFONDO OFFICINA -->
+  <div class="workshop-parallax" aria-hidden="true">
+    <svg class="p-item p-gear-1" data-speed="0.18" viewBox="0 0 100 100">
+      <path fill="currentColor" d="M94 56v-12l-11-2c-1-4-3-8-5-11l6-9-8-8-9 6c-3-2-7-4-11-5l-2-11h-12l-2 11c-4 1-8 3-11 5l-9-6-8 8 6 9c-2 3-4 7-5 11l-11 2v12l11 2c1 4 3 8 5 11l-6 9 8 8 9-6c3 2 7 4 11 5l2 11h12l2-11c4-1 8-3 11-5l9 6 8-8-6-9c2-3 4-7 5-11l11-2zm-44 12c-10 0-18-8-18-18s8-18 18-18 18 8 18 18-8 18-18 18z"/>
+    </svg>
+    <svg class="p-item p-wrench" data-speed="-0.22" viewBox="0 0 100 100">
+      <path fill="currentColor" d="M84 16c-7-7-18-9-27-4l12 12-6 6-12-12c-5 9-3 20 4 27 6 6 14 8 22 6l-45 45c-4 4-10 4-14 0s-4-10 0-14l45-45c2-8 0-16-6-22z"/>
+    </svg>
+    <svg class="p-item p-piston" data-speed="0.12" viewBox="0 0 100 100">
+      <path fill="currentColor" d="M25 15h50v30H25V15zm8 8v4h34v-4H33zm0 10v4h34v-4H33zm11 16h12v22l8 14H36l8-14V49zm6 28a5 5 0 100 10 5 5 0 000-10z"/>
+    </svg>
+    <svg class="p-item p-bolt" data-speed="-0.15" viewBox="0 0 100 100">
+      <polygon fill="currentColor" points="50,8 88,29 88,71 50,92 12,71 12,29" />
+      <circle fill="#222B32" cx="50" cy="50" r="18" />
+    </svg>
+  </div>
+
+  <!-- NAVBAR STILE PLACCA METALLICA -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand-link" aria-label="Garage Sessions Home">
-        <img src="assets/logo-garage-sessions.png" alt="Garage Sessions Events Logo" class="nav-logo" />
+        <img src="assets/logo-garage-sessions.png" alt="Garage Sessions Logo" class="nav-logo" />
+        <span class="unit-code">BAY // 01</span>
       </a>
       <nav class="nav-links" id="navLinks">
-        <a href="#concept">Concept</a>
-        <a href="#eventi">Eventi</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#liste" class="btn-nav">Mettiti in Lista</a>
+        <a href="#parete-attrezzi"><span class="nav-idx">01.</span> L'Officina</a>
+        <a href="#banco-eventi"><span class="nav-idx">02.</span> Banco Eventi</a>
+        <a href="#bacheca-foto"><span class="nav-idx">03.</span> Rullino</a>
+        <a href="#ordine-lavoro" class="btn-nav">Entra in Lista</a>
       </nav>
       <button class="burger" id="burgerBtn" aria-label="Apri menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -29,85 +47,223 @@
     </div>
   </header>
 
-  <!-- HERO -->
+  <!-- ZONA 00: LA SARACINESCA / INGRESSO -->
   <section class="hero" id="top">
-    <div class="hero-overlay"></div>
-    <div class="container hero-content">
-      <img src="assets/logo-garage-sessions.png" alt="Garage Sessions" class="hero-logo" />
-      <p class="hero-kicker">ROME BIKERS NIGHT · OPEN TO ALL</p>
-      <h1 class="hero-title">RIDE HARD.<br /><span>GATHER LOUDER.</span></h1>
-      <p class="hero-sub">
-        Non solo asfalto e motori: serate in club, pub, uscite e weekend pensati per ritrovarsi, fare community e vivere la notte insieme.
-      </p>
-      <div class="hero-cta">
-        <a href="#liste" class="btn btn-primary">Mettiti in Lista</a>
-        <a href="#eventi" class="btn btn-ghost">Prossimo Evento</a>
+    <div class="shutter-lines" aria-hidden="true"></div>
+    <div class="spotlight" aria-hidden="true"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="rivet-plate">
+          <span class="rivet"></span>
+          <span class="plate-text">ROMA // UNDERGROUND BIKERS COLLECTIVE</span>
+          <span class="rivet"></span>
+        </div>
+
+        <h1 class="hero-title">
+          SPEGNI IL MOTORE.<br />
+          <span>ACCENDI LA NOTTE.</span>
+        </h1>
+
+        <p class="hero-sub">
+          Non il solito raduno sul piazzale. <strong>Garage Sessions</strong> porta lo spirito dell’officina dentro i club, i pub e le uscite fuori porta di Roma. Zero formalità, solo gente che vive le due ruote.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#ordine-lavoro" class="btn btn-primary">
+            <span class="btn-tag">[+]</span> Mettiti in Lista
+          </a>
+          <a href="#banco-eventi" class="btn btn-steel">
+            Vai al Banco Eventi →
+          </a>
+        </div>
+
+        <div class="telemetry-bar">
+          <div class="tele-item">
+            <span class="tele-label">PROSSIMO TURNO</span>
+            <span class="tele-val">VEN 18 DIC · 23:00</span>
+          </div>
+          <div class="tele-item">
+            <span class="tele-label">COORDINATE</span>
+            <span class="tele-val">CLARA · ROMA CENTRO</span>
+          </div>
+          <div class="tele-item">
+            <span class="tele-label">STATO SARACINESCA</span>
+            <span class="tele-val status-open">● APERTA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-emblem-wrap" data-speed="-0.08">
+        <div class="emblem-frame">
+          <span class="screw tl"></span><span class="screw tr"></span>
+          <span class="screw bl"></span><span class="screw br"></span>
+          <img src="assets/logo-garage-sessions.png" alt="Garage Sessions Emblem" class="hero-logo" />
+          <div class="emblem-caption">EST. 2026 // GARAGE SESSIONS CREW</div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 1. CONCEPT -->
-  <section class="section" id="concept">
+  <!-- ZONA 01: LA PARETE ATTREZZI (PEGBOARD INTERATTIVA) -->
+  <section class="section pegboard-section" id="parete-attrezzi">
     <div class="container">
       <div class="section-head">
-        <span class="tag">01 / IL CONCEPT</span>
-        <h2>COS’È GARAGE SESSIONS</h2>
+        <span class="tag">ZONA 01 // PARETE ATTREZZI</span>
+        <h2>COSA SUCCEDE IN OFFICINA</h2>
         <p class="section-lead">
-          Garage Sessions nasce per riunire la community dei motociclisti fuori dai soliti giri: un format che unisce serate in discoteca e pub, ritrovi, uscite e weekend.
+          Seleziona un attrezzo dal pannello forato per aprire la scheda tecnica del format.
         </p>
       </div>
 
-      <div class="grid-3">
-        <article class="card">
-          <span class="card-num">01</span>
-          <h3>Club &amp; Nightlife</h3>
-          <p>Serate in locale, DJ set e piste pensate per staccare dal casco e fare gruppo senza rigidità.</p>
-        </article>
-        <article class="card">
-          <span class="card-num">02</span>
-          <h3>Pub, Uscite &amp; Weekend</h3>
-          <p>Dalle birre al pub ai giri in moto e ai fine settimana fuori porta: occasioni concrete per conoscersi dal vivo.</p>
-        </article>
-        <article class="card">
-          <span class="card-num">03</span>
-          <h3>Community Reale</h3>
-          <p>Uno spazio aperto a chi vive la moto come stile di vita, con serate accessibili e atmosfera diretta.</p>
-        </article>
+      <div class="pegboard-layout">
+        <!-- Selettori cliccabili stile attrezzi appesi -->
+        <div class="tool-rack" role="tablist" aria-label="Strumenti del format">
+          <button class="tool-hook active" data-tool="club" role="tab" aria-selected="true">
+            <span class="hook-pin"></span>
+            <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+            </svg>
+            <div class="tool-meta">
+              <span class="tool-code">ATTREZZO #01</span>
+              <strong>Chiave 19 // Club &amp; Nightlife</strong>
+            </div>
+            <span class="tool-arrow">→</span>
+          </button>
+
+          <button class="tool-hook" data-tool="ride" role="tab" aria-selected="false">
+            <span class="hook-pin"></span>
+            <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="9"/>
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M12 3v6M12 15v6M3 12h6M15 12h6"/>
+            </svg>
+            <div class="tool-meta">
+              <span class="tool-code">ATTREZZO #02</span>
+              <strong>Ruota Libera // Pub &amp; Uscite</strong>
+            </div>
+            <span class="tool-arrow">→</span>
+          </button>
+
+          <button class="tool-hook" data-tool="crew" role="tab" aria-selected="false">
+            <span class="hook-pin"></span>
+            <svg class="tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+            <div class="tool-meta">
+              <span class="tool-code">ATTREZZO #03</span>
+              <strong>Candela // Community Reale</strong>
+            </div>
+            <span class="tool-arrow">→</span>
+          </button>
+        </div>
+
+        <!-- Display scheda tecnica attrezzo selezionato -->
+        <div class="tool-bench-screen">
+          <div class="bench-header">
+            <span class="bench-dots"><i></i><i></i><i></i></span>
+            <span class="bench-file" id="toolFileCode">SPEC_SHEET_01.LOG</span>
+          </div>
+
+          <div class="tool-detail active" id="tool-club">
+            <span class="spec-badge">SETUP NOTTURNO</span>
+            <h3>CLUB &amp; NIGHTLIFE SENZA FILTRI</h3>
+            <p>
+              Portiamo la mentalità da garage dentro i locali di Roma. Niente tavoli ingessati o selezioni snob: DJ set spinti, birra fresca e l'energia di chi si riconosce al volo anche senza casco in testa.
+            </p>
+            <ul class="spec-list">
+              <li><span>DRESS CODE:</span> Come scendi dalla moto (pelle, denim, streetwear)</li>
+              <li><span>SOUND:</span> Selezione elettronica, urban &amp; clubbing</li>
+              <li><span>FORMULA:</span> Ingresso in lista agevolato + drink/birre</li>
+            </ul>
+          </div>
+
+          <div class="tool-detail" id="tool-ride">
+            <span class="spec-badge">SU STRADA E FUORI PORTA</span>
+            <h3>PUB, BIRRE &amp; WEEKEND IN SELLA</h3>
+            <p>
+              La serata in club è solo il punto di partenza. Organizziamo ritrovi infrasettimanali nei pub giusti, giri mattutini fuori Roma e weekend on the road per macinare chilometri insieme.
+            </p>
+            <ul class="spec-list">
+              <li><span>CILINDRATE:</span> Tutte benvenute — dal 125 alle custom e naked</li>
+              <li><span>RITROVI:</span> Punti d'incontro rapidi tra Centro e periferia</li>
+              <li><span>SPIRITO:</span> Nessuno resta indietro, zero gare su strada</li>
+            </ul>
+          </div>
+
+          <div class="tool-detail" id="tool-crew">
+            <span class="spec-badge">CONNESSIONI VERE</span>
+            <h3>UNA CREW APERTA A TUTTI</h3>
+            <p>
+              Che tu abbia appena preso la patente o guidi da dieci anni, Garage Sessions è il posto dove trovi compagni di viaggio, consigli meccanici davanti a una pinta e nuove facce con la stessa scimmia.
+            </p>
+            <ul class="spec-list">
+              <li><span>ACCESSO:</span> Aperto a rider, zavorrine e appassionati</li>
+              <li><span>ATMOSFERA:</span> Diretta, informale, Zero gerarchie</li>
+              <li><span>PROSSIMO STEP:</span> Vieni al primo evento e presentati al banco</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 2. EVENTI -->
-  <section class="section section-alt" id="eventi">
+  <!-- ZONA 02: IL BANCO LAVORO / EVENTI -->
+  <section class="section workbench-section" id="banco-eventi">
     <div class="container">
       <div class="section-head">
-        <span class="tag">02 / EVENTI</span>
-        <h2>LINE-UP &amp; CALENDARIO</h2>
+        <span class="tag">ZONA 02 // BANCO LAVORO</span>
+        <h2>PROSSIME ACCENSIONI</h2>
       </div>
 
-      <div class="event-tabs" role="tablist">
-        <button class="tab-btn active" data-tab="next" role="tab" aria-selected="true">Next Events</button>
-        <button class="tab-btn" data-tab="past" role="tab" aria-selected="false">Passati</button>
+      <div class="industrial-switch" role="tablist">
+        <button class="tab-btn active" data-tab="next" role="tab" aria-selected="true">
+          <span class="led"></span> IN PROGRAMMA (01)
+        </button>
+        <button class="tab-btn" data-tab="past" role="tab" aria-selected="false">
+          <span class="led"></span> ARCHIVIO STORICO (00)
+        </button>
       </div>
 
       <!-- NEXT EVENTS -->
       <div class="tab-panel active" id="panel-next">
-        <article class="featured-event">
+        <article class="flyer-board">
           <div class="event-poster-wrap">
+            <span class="magnet top-left"></span>
+            <span class="magnet top-right"></span>
             <img src="assets/flyer-xmas-edition.png" alt="Locandina Party in Garage Xmas Edition" />
           </div>
+
           <div class="event-details">
-            <span class="badge-live">PROSSIMO EVENTO · XMAS EDITION</span>
+            <div class="ticket-top">
+              <span class="badge-live">● PRIMO EVENTO UFFICIALE</span>
+              <span class="ticket-serial">#GS-001-XMAS</span>
+            </div>
+
             <h3>PARTY IN GARAGE — XMAS EDITION</h3>
-            <p class="event-meta">
-              <strong>Ven 18 Dic</strong> · <strong>23:00 – 03:30</strong> · Clara — Largo Teatro Valle, 4 · Roma Centro
-            </p>
+
+            <div class="event-specs">
+              <div class="spec-box">
+                <span class="spec-k">DATA &amp; ORA</span>
+                <span class="spec-v">Ven 18 Dic · 23:00 – 03:30</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-k">OFFICINA / CLUB</span>
+                <span class="spec-v">Clara — Largo Teatro Valle, 4 (Roma)</span>
+              </div>
+              <div class="spec-box">
+                <span class="spec-k">FORMULA INGRESSO</span>
+                <span class="spec-v">15€ con 2 birre incluse</span>
+              </div>
+            </div>
+
             <p class="event-desc">
-              DJ set all night long. <strong>15€ con 2 birre incluse</strong>. Info, liste e privè attivi.
+              Apriamo ufficialmente le saracinesche per la festa di Natale della crew. DJ set all night long, birre ghiacciate e tutta la community riunita in centro a Roma. Liste nominali e privè già attivi.
             </p>
+
             <div class="event-actions">
-              <a href="#liste" class="btn btn-primary">Entra in Lista</a>
-              <a href="https://wa.me/393342017589?text=Ciao!%20Vorrei%20info%20e%20lista%20per%20Party%20in%20Garage%20Xmas%20Edition" target="_blank" rel="noopener" class="btn btn-ghost">Scrivi su WhatsApp</a>
+              <a href="#ordine-lavoro" class="btn btn-primary">Mettiti in Lista Ora</a>
+              <a href="https://wa.me/393342017589?text=Ciao!%20Vorrei%20info%20e%20lista%20per%20Party%20in%20Garage%20Xmas%20Edition" target="_blank" rel="noopener" class="btn btn-steel">WhatsApp Diretto</a>
             </div>
           </div>
         </article>
@@ -115,95 +271,131 @@
 
       <!-- PAST EVENTS -->
       <div class="tab-panel" id="panel-past">
-        <div class="past-box">
-          <p><strong>Stiamo per accendere il primo motore.</strong></p>
+        <div class="empty-bay">
+          <span class="mono-alert">[ ARCHIVIO IN ATTESA DI PRIMO AVVIAMENTO ]</span>
+          <h3>Motori ancora caldi per il debutto</h3>
           <p>
-            Non ci sono ancora eventi passati in archivio: il debutto ufficiale è <strong>Party in Garage — Xmas Edition</strong> (Ven 18 Dic). Da qui in avanti raccoglieremo serate, uscite e weekend.
+            Il registro degli eventi passati è ancora vuoto: la prima data ufficiale è <strong>Party in Garage — Xmas Edition</strong> di venerdì 18 dicembre. Dopo la serata troverai qui tutto lo storico.
           </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 3. GALLERY -->
-  <section class="section" id="gallery">
+  <!-- ZONA 03: CAVO D'ACCIAIO / GALLERY -->
+  <section class="section gallery-section" id="bacheca-foto">
     <div class="container">
       <div class="section-head">
-        <span class="tag">03 / GALLERY</span>
-        <h2>FOTO &amp; ARCHIVIO SERATE</h2>
+        <span class="tag">ZONA 03 // RULLINO D'OFFICINA</span>
+        <h2>SCATTI DALLA NOTTE</h2>
       </div>
 
-      <div class="coming-soon-box">
-        <div class="coming-badge">FIRST IGNITION SOON</div>
-        <h3>Le foto arrivano dopo il primo evento</h3>
-        <p>
-          Al momento non ci sono scatti caricati: stiamo per fare il primo evento. Dopo la serata pubblicheremo qui foto, clip e momenti della community.
+      <div class="wire-rack">
+        <div class="steel-cable" aria-hidden="true"></div>
+        <div class="polaroid-grid">
+          <div class="polaroid-slot">
+            <span class="clip"></span>
+            <div class="polaroid-frame">
+              <span>FRAME #01</span>
+              <p>IN SVILUPPO</p>
+            </div>
+            <small>18.12.2026 // CLARA</small>
+          </div>
+          <div class="polaroid-slot">
+            <span class="clip"></span>
+            <div class="polaroid-frame">
+              <span>FRAME #02</span>
+              <p>FIRST IGNITION</p>
+            </div>
+            <small>CREW &amp; BIKES</small>
+          </div>
+          <div class="polaroid-slot">
+            <span class="clip"></span>
+            <div class="polaroid-frame">
+              <span>FRAME #03</span>
+              <p>UPLOAD SOON</p>
+            </div>
+            <small>AFTERPARTY ARCHIVE</small>
+          </div>
+        </div>
+        <p class="wire-note">
+          I primi scatti verranno appesi qui subito dopo la serata del 18 dicembre.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- 4. METTITI IN LISTA & INFO -->
-  <section class="section section-alt" id="liste">
+  <!-- ZONA 04: SCHEDA ORDINE DI LAVORO / LISTE -->
+  <section class="section workorder-section" id="ordine-lavoro">
     <div class="container">
       <div class="section-head">
-        <span class="tag">04 / LISTE &amp; INFO</span>
-        <h2>METTITI IN LISTA E CHIEDI INFORMAZIONI</h2>
+        <span class="tag">ZONA 04 // REGISTRO INGRESSI</span>
+        <h2>COMPILA L'ORDINE DI LAVORO</h2>
         <p class="section-lead">
-          Vuoi metterti in lista, chiedere dettagli su ingresso, privè o prossimi appuntamenti? Compila il form o contattaci direttamente.
+          Inserisci i tuoi dati per entrare in lista, prenotare un privè o chiedere dettagli: il sistema genera il messaggio pronto per WhatsApp.
         </p>
       </div>
 
       <div class="contact-grid">
-        <form class="list-form" id="listForm">
+        <form class="work-order-form" id="listForm">
+          <div class="wo-header">
+            <span>MODULO // GS-LIST-2026</span>
+            <span>DESTINAZIONE: BANCO ACCETTAZIONE</span>
+          </div>
+
           <div class="form-row">
-            <label for="nome">Nome / Nickname *</label>
+            <label for="nome">01. Nome / Nickname *</label>
             <input type="text" id="nome" name="nome" placeholder="Es. Marco / MotoValerio" required />
           </div>
 
-          <div class="form-row">
-            <label for="evento">Evento *</label>
-            <select id="evento" name="evento" required>
-              <option value="Party in Garage — Xmas Edition (Ven 18 Dic)">Party in Garage — Xmas Edition (Ven 18 Dic)</option>
-              <option value="Prossime Serate / Uscite / Weekend">Prossime Serate / Uscite / Weekend</option>
-              <option value="Generale / Community">Generale / Community</option>
-            </select>
+          <div class="form-row-2">
+            <div class="form-row">
+              <label for="evento">02. Appuntamento *</label>
+              <select id="evento" name="evento" required>
+                <option value="Party in Garage — Xmas Edition (Ven 18 Dic)">Party in Garage — Xmas Edition (18 Dic)</option>
+                <option value="Prossime Serate / Uscite / Weekend">Prossime Serate / Uscite</option>
+                <option value="Generale / Community">Generale / Community</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="richiesta">03. Tipo di richiesta *</label>
+              <select id="richiesta" name="richiesta" required>
+                <option value="Mettiti in lista">Mettiti in lista</option>
+                <option value="Richiesta privè">Richiesta privè</option>
+                <option value="Chiedi informazioni">Chiedi informazioni</option>
+                <option value="Altro">Altro</option>
+              </select>
+            </div>
           </div>
 
           <div class="form-row">
-            <label for="richiesta">Tipo di richiesta *</label>
-            <select id="richiesta" name="richiesta" required>
-              <option value="Mettiti in lista">Mettiti in lista</option>
-              <option value="Chiedi informazioni">Chiedi informazioni</option>
-              <option value="Richiesta privè">Richiesta privè</option>
-              <option value="Altro">Altro</option>
-            </select>
-          </div>
-
-          <div class="form-row">
-            <label for="persone">Numero persone</label>
+            <label for="persone">04. Numero persone in gruppo</label>
             <input type="number" id="persone" name="persone" min="1" max="30" value="1" />
           </div>
 
           <div class="form-row">
-            <label for="note">Note o domande</label>
-            <textarea id="note" name="note" rows="3" placeholder="Scrivi qui dettagli, orario o domande..."></textarea>
+            <label for="note">05. Note tecniche o domande</label>
+            <textarea id="note" name="note" rows="3" placeholder="Orario di arrivo, richieste particolari o domande..."></textarea>
           </div>
 
-          <button type="submit" class="btn btn-primary btn-full">Invia Richiesta su WhatsApp</button>
+          <button type="submit" class="btn btn-primary btn-full">Trasmetti su WhatsApp →</button>
           <p class="form-hint" id="formStatus" role="status"></p>
         </form>
 
         <aside class="info-box">
-          <h3>Info, Liste &amp; Privè</h3>
-          <p>Contatto diretto per liste, privè, collaborazioni e informazioni sugli eventi:</p>
+          <span class="tag">LINEA DIRETTA OFFICINA</span>
+          <h3>CONTATTO RAPIDO</h3>
+          <p>Preferisci scrivere o chiamare senza compilare il modulo? Usa il canale diretto qui sotto:</p>
+
           <div class="phone-card">
-            <span class="phone-label">TELEFONO / WHATSAPP</span>
+            <span class="phone-label">FREQUENZA WHATSAPP / TEL</span>
             <a href="tel:+393342017589" class="phone-number">+39 334 201 7589</a>
           </div>
+
           <div class="direct-btns">
-            <a href="https://wa.me/393342017589" target="_blank" rel="noopener" class="btn btn-primary">Apri WhatsApp</a>
-            <a href="tel:+393342017589" class="btn btn-ghost">Chiama Ora</a>
+            <a href="https://wa.me/393342017589" target="_blank" rel="noopener" class="btn btn-primary btn-full">Apri Chat WhatsApp</a>
+            <a href="tel:+393342017589" class="btn btn-steel btn-full">Chiama al Banco</a>
           </div>
         </aside>
       </div>
@@ -213,8 +405,8 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-inner">
-      <p>© <span id="year"></span> GARAGE SESSIONS — Born to ride, made for gathering.</p>
-      <a href="tel:+393342017589">+39 334 201 7589</a>
+      <p>© <span id="year"></span> GARAGE SESSIONS — Bikers Night &amp; Underground Community · Roma</p>
+      <a href="tel:+393342017589" class="footer-tel">+39 334 201 7589</a>
     </div>
   </footer>
 
