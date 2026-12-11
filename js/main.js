@@ -17,7 +17,66 @@ navLinks.querySelectorAll("a").forEach((link) => {
   });
 });
 
-// Switch tab Next Events / Passati
+// Parallasse fluida officina (desktop + smartphone)
+const parallaxItems = document.querySelectorAll("[data-speed]");
+let ticking = false;
+
+function updateParallax() {
+  const scrollY = window.scrollY;
+  parallaxItems.forEach((el) => {
+    const speed = parseFloat(el.dataset.speed) || 0;
+    const offset = scrollY * speed;
+    const rotate = scrollY * speed * 0.18;
+    el.style.transform = `translate3d(0, ${offset}px, 0) rotate(${rotate}deg)`;
+  });
+  ticking = false;
+}
+
+window.addEventListener(
+  "scroll",
+  () => {
+    if (!ticking) {
+      window.requestAnimationFrame(updateParallax);
+      ticking = true;
+    }
+  },
+  { passive: true }
+);
+
+// Interazione Parete Attrezzi (Pegboard)
+const toolHooks = document.querySelectorAll(".tool-hook");
+const toolDetails = {
+  club: document.getElementById("tool-club"),
+  ride: document.getElementById("tool-ride"),
+  crew: document.getElementById("tool-crew"),
+};
+const toolFileCode = document.getElementById("toolFileCode");
+const fileLabels = {
+  club: "SPEC_SHEET_01_NIGHTLIFE.LOG",
+  ride: "SPEC_SHEET_02_ROAD_PUB.LOG",
+  crew: "SPEC_SHEET_03_COMMUNITY.LOG",
+};
+
+toolHooks.forEach((hook) => {
+  hook.addEventListener("click", () => {
+    toolHooks.forEach((h) => {
+      h.classList.remove("active");
+      h.setAttribute("aria-selected", "false");
+    });
+    hook.classList.add("active");
+    hook.setAttribute("aria-selected", "true");
+
+    const selected = hook.dataset.tool;
+    Object.entries(toolDetails).forEach(([key, panel]) => {
+      panel.classList.toggle("active", key === selected);
+    });
+    if (toolFileCode && fileLabels[selected]) {
+      toolFileCode.textContent = fileLabels[selected];
+    }
+  });
+});
+
+// Switch tab Banco Eventi
 const tabButtons = document.querySelectorAll(".tab-btn");
 const panels = {
   next: document.getElementById("panel-next"),
@@ -40,7 +99,7 @@ tabButtons.forEach((btn) => {
   });
 });
 
-// Invio richiesta lista / info su WhatsApp
+// Invio Ordine di Lavoro su WhatsApp
 const listForm = document.getElementById("listForm");
 const formStatus = document.getElementById("formStatus");
 const PHONE_WA = "393342017589";
@@ -49,24 +108,26 @@ listForm.addEventListener("submit", (e) => {
   e.preventDefault();
 
   const nome = document.getElementById("nome").value.trim();
-  const persone = document.getElementById("persone").value.trim();
   const evento = document.getElementById("evento").value;
+  const richiesta = document.getElementById("richiesta").value;
+  const persone = document.getElementById("persone").value.trim();
   const note = document.getElementById("note").value.trim();
 
   if (!nome) {
-    formStatus.textContent = "Inserisci almeno il nome o nickname.";
+    formStatus.textContent = "[ERRORE] Inserisci almeno il nome o nickname.";
     return;
   }
 
-  let messaggio = `Ciao Garage Sessions! Vorrei mettermi in lista / chiedere info:\n`;
+  let messaggio = `Ciao Garage Sessions! Nuova richiesta dal sito:\n`;
   messaggio += `• Nome: ${nome}\n`;
-  messaggio += `• Persone: ${persone}\n`;
-  messaggio += `• Evento/Richiesta: ${evento}`;
+  messaggio += `• Richiesta: ${richiesta}\n`;
+  messaggio += `• Evento: ${evento}\n`;
+  messaggio += `• Persone: ${persone}`;
   if (note) {
     messaggio += `\n• Note: ${note}`;
   }
 
   const url = `https://wa.me/${PHONE_WA}?text=${encodeURIComponent(messaggio)}`;
-  formStatus.textContent = "Apertura di WhatsApp in corso...";
+  formStatus.textContent = "[OK] Apertura WhatsApp in corso...";
   window.open(url, "_blank", "noopener");
 });
